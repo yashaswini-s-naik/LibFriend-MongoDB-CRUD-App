@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Librarian Dashboard - LibFriend</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Librarian Dashboard</h1>
+    <div class="top">
+      <input id="search" placeholder="Search books..." />
+      <button id="btnSearch">Search</button>
+      <button id="btnAddNew">+ Add New Book</button>
+      <button id="logout">Logout</button>
+    </div>
+    <div id="books"></div>
+    <div class="add-book" id="addBookSection" style="display:none;">
+      <h3>Add / Edit Book</h3>
+      <form id="bookForm">
+        <input id="bookId" type="hidden" />
+        <input id="title" placeholder="Title" required />
+        <input id="author" placeholder="Author" required />
+        <input id="isbn" placeholder="ISBN" />
+        <input id="quantity" type="number" placeholder="Quantity" min="0" />
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit">Save</button>
+        <button id="cancelEdit" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+  <script src="/js/app.js"></script>
+  <script src="/js/librarian.js"></script>
+</body>
+</html>

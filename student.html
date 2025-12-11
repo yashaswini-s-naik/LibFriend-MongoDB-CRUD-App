@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library Catalog - LibFriend</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 style="font-size:36px;">📚 Library Catalog</h1>
+
+    <div class="top" style="display:flex; gap:10px; align-items:center;">
+      <input id="search" placeholder="Search books..." />
+      <button id="btnSearch">Search</button>
+      <button id="logout" style="background:#ff4d4d;">Logout</button>
+    </div>
+
+    <div id="books"></div>
+
+  </div>
+
+  <script src="/js/app.js"></script>
+
+  <script>
+    // Search Events
+    document.getElementById("btnSearch").addEventListener("click", loadBooks);
+    document.getElementById("search").addEventListener("keyup", (e) => {
+      if (e.key === "Enter") loadBooks();
+    });
+
+    // Logout Button → Redirect to login page
+    document.getElementById("logout").addEventListener("click", () => {
+      // clear session if needed
+      localStorage.removeItem("user");  
+      sessionStorage.clear();
+
+      window.location.href = "login.html";  // redirect
+    });
+
+    // Load books initially
+    loadBooks();
+  </script>
+
+</body>
+</html>

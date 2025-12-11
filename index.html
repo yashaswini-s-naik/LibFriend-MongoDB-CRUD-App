@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LibFriend</title>
+
+  <style>
+    /* -------- Global Page Style -------- */
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", Arial, sans-serif;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* -------- Main Container -------- */
+    .container {
+        width: 90%;
+        max-width: 700px;
+        background: rgba(255, 255, 255, 0.12);
+        padding: 50px 40px;
+        border-radius: 20px;
+        text-align: center;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 8px 35px rgba(0, 0, 0, 0.25);
+        animation: fadeIn 1s ease;
+    }
+
+    /* -------- Heading -------- */
+    .container h1 {
+        font-size: 45px;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 10px;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* -------- Subheading -------- */
+    .container p {
+        font-size: 20px;
+        color: #f0f0f0;
+        margin-top: 10px;
+        line-height: 1.5;
+    }
+
+    /* -------- Links Section -------- */
+    .links {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* -------- Buttons (Links) -------- */
+    .links a {
+        text-decoration: none;
+        background: #ffffff;
+        color: #333;
+        padding: 12px 25px;
+        font-size: 18px;
+        font-weight: 600;
+        border-radius: 30px;
+        transition: all 0.3s ease;
+        box-shadow: 0px 5px 20px rgba(255, 255, 255, 0.4);
+    }
+
+    .links a:hover {
+        background: #000;
+        color: #fff;
+        transform: translateY(-4px);
+        box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    /* -------- Fade-in Animation -------- */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(15px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* -------- Mobile Responsive -------- */
+    @media (max-width: 480px) {
+        .container {
+            padding: 35px 20px;
+        }
+
+        .container h1 {
+            font-size: 32px;
+        }
+
+        .container p {
+            font-size: 17px;
+        }
+
+        .links a {
+            padding: 10px 18px;
+            font-size: 16px;
+        }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>📚 Welcome to LibFriend</h1>
+
+    <p>Your smart digital librarian — manage, explore, and discover books.</p>
+
+    <div class="links">
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+      <a href="student.html">Browse Books</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

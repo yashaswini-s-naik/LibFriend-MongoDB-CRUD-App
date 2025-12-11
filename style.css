@@ -1,0 +1,160 @@
+/* ---------------- GLOBAL STYLES ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #6b73ff, #000dff);
+    min-height: 100vh;
+    padding: 30px;
+    color: #222;
+}
+
+/* ----------- CONTAINER (Main Pages) ----------- */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ----------- FORM CONTAINER (Login/Register/Add Book) ----------- */
+.form-container {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.20);
+    border-radius: 14px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+}
+
+/* ------------------------ HEADINGS ------------------------ */
+h1, h2, h3 {
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ------------------------ INPUTS ------------------------ */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.85);
+    font-size: 15px;
+    outline: none;
+    transition: .25s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ------------------------ BUTTON ------------------------ */
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #ff6b6b;
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #ff3b3b;
+    transform: translateY(-2px);
+}
+
+/* ------------------------ NAV LINKS ------------------------ */
+.links a {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-right: 10px;
+    background: #4c9fff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.links a:hover {
+    background: #1e75ff;
+    transform: scale(1.05);
+}
+
+/* ------------------------ SEARCH BAR ------------------------ */
+.top {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.top input {
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.9);
+}
+
+/* ------------------------ BOOK CARD ------------------------ */
+#books {
+    margin-top: 20px;
+}
+
+.book {
+    background: rgba(255,255,255,0.95);
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    transition: .3s;
+}
+
+.book:hover {
+    transform: scale(1.02);
+}
+
+.book .meta {
+    font-size: 14px;
+    margin-top: 6px;
+    color: #444;
+}
+
+/* ------------------------ ACTION BUTTONS ------------------------ */
+.book .actions {
+    margin-top: 12px;
+}
+
+.book .actions button {
+    width: auto;
+    padding: 8px 14px;
+    margin-right: 8px;
+    border-radius: 8px;
+    background: #4c9fff;
+    transition: .3s;
+}
+
+.book .actions button:hover {
+    background: #1e75ff;
+    transform: translateY(-2px);
+}
